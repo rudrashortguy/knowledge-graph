@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+spacy
+networkx
+pandas
+pydantic
+python-multipart
+pytest httpx asyncio
